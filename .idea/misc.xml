@@ -1,0 +1,43 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AndroidStudioProjects/cosmacvip_native/app/src/main/res/layout/activity_main.xml" value="0.1" />
+        <entry key="..\:/AndroidStudioProjects/cosmacvip_native/app/src/main/res/layout/fragment_tapedeck.xml" value="0.2774252039891206" />
+        <entry key="..\:/AndroidStudioProjects/cosmacvip_native/app/src/main/res/layout/simple_list_item_1.xml" value="0.2774252039891206" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/bg_on_switch.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/ic_launcher_background.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/led_off.xml" value="0.2164102564102564" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/led_on.xml" value="0.15" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/pad_button_bg.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/switch_thumb.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/switch_track.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/switch_track_material.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/thumb.xml" value="0.1712962962962963" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/track.xml" value="0.15925925925925927" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/transparent_bg_w.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/drawable/transparent_button_bg.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/layout/activity_main.xml" value="0.38589211618257263" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/layout/fragment_tapedeck.xml" value="0.33" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/layout/simple_list_item_1.xml" value="0.15729166666666666" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.1734375" />
+        <entry key="..\:/Users/hayato/AndroidStudioProjects/cosmacvip/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.1734375" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+  <component name="VisualizationToolProject">
+    <option name="state">
+      <ProjectState>
+        <option name="scale" value="0.164996337890625" />
+      </ProjectState>
+    </option>
+  </component>
+</project>
